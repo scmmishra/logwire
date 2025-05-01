@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  source: one
+  level: MyString
+  logged_at: 2025-05-01 18:36:02
+  message: MyText
+  request_id: MyString
+  controller: MyString
+  action: MyString
+  method: MyString
+  path: MyString
+  status: 1
+  tags: MyString
+  data: MyString
+
+two:
+  source: two
+  level: MyString
+  logged_at: 2025-05-01 18:36:02
+  message: MyText
+  request_id: MyString
+  controller: MyString
+  action: MyString
+  method: MyString
+  path: MyString
+  status: 1
+  tags: MyString
+  data: MyString
