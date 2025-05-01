@@ -1,0 +1,267 @@
+/* --- Flexbox --- */
+
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+
+/* Flex Direction */
+.flex-row {
+  flex-direction: row;
+}
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-col-reverse {
+  flex-direction: column-reverse;
+}
+
+/* Flex Wrap */
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+/* Align Items */
+.items-start {
+  align-items: flex-start;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-center {
+  align-items: center;
+}
+.items-baseline {
+  align-items: baseline;
+}
+.items-stretch {
+  align-items: stretch;
+}
+
+/* Justify Content */
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-around {
+  justify-content: space-around;
+}
+.justify-evenly {
+  justify-content: space-evenly;
+}
+
+/* Flex Grow / Shrink */
+.flex-grow {
+  flex-grow: 1;
+}
+.flex-grow-0 {
+  flex-grow: 0;
+}
+.flex-shrink {
+  flex-shrink: 1;
+}
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+/* --- Grid --- */
+
+.grid {
+  display: grid;
+}
+.inline-grid {
+  display: inline-grid;
+}
+
+/* Grid Template Columns (Example: up to 6 columns) */
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.grid-cols-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.grid-cols-none {
+  grid-template-columns: none;
+}
+
+/* Grid Column Span (Example: up to 6 columns + full) */
+.col-auto {
+  grid-column: auto;
+}
+.col-span-1 {
+  grid-column: span 1 / span 1;
+}
+.col-span-2 {
+  grid-column: span 2 / span 2;
+}
+.col-span-3 {
+  grid-column: span 3 / span 3;
+}
+.col-span-4 {
+  grid-column: span 4 / span 4;
+}
+.col-span-5 {
+  grid-column: span 5 / span 5;
+}
+.col-span-6 {
+  grid-column: span 6 / span 6;
+}
+.col-span-full {
+  grid-column: 1 / -1;
+}
+
+/* Grid Row Span (Example: up to 6 rows + full) */
+.row-auto {
+  grid-row: auto;
+}
+.row-span-1 {
+  grid-row: span 1 / span 1;
+}
+.row-span-2 {
+  grid-row: span 2 / span 2;
+}
+.row-span-3 {
+  grid-row: span 3 / span 3;
+}
+.row-span-4 {
+  grid-row: span 4 / span 4;
+}
+.row-span-5 {
+  grid-row: span 5 / span 5;
+}
+.row-span-6 {
+  grid-row: span 6 / span 6;
+}
+.row-span-full {
+  grid-row: 1 / -1;
+}
+
+/* --- Gap (Applies to Flexbox and Grid) --- */
+/* Using the spacing scale: 0.25, 0.5, 1, 2, 3, 4, 5, 6, 7, 8 */
+
+/* Gap */
+.gap-0\.25 {
+  gap: var(--space-1-4);
+}
+.gap-0\.5 {
+  gap: var(--space-1-2);
+}
+.gap-1 {
+  gap: var(--space);
+}
+.gap-2 {
+  gap: var(--space-2x);
+}
+.gap-3 {
+  gap: var(--space-3x);
+}
+.gap-4 {
+  gap: var(--space-4x);
+}
+.gap-5 {
+  gap: var(--space-5x);
+}
+.gap-6 {
+  gap: var(--space-6x);
+}
+.gap-7 {
+  gap: var(--space-7x);
+}
+.gap-8 {
+  gap: var(--space-8x);
+}
+
+/* Column Gap */
+.gap-x-0\.25 {
+  column-gap: var(--space-1-4);
+}
+.gap-x-0\.5 {
+  column-gap: var(--space-1-2);
+}
+.gap-x-1 {
+  column-gap: var(--space);
+}
+.gap-x-2 {
+  column-gap: var(--space-2x);
+}
+.gap-x-3 {
+  column-gap: var(--space-3x);
+}
+.gap-x-4 {
+  column-gap: var(--space-4x);
+}
+.gap-x-5 {
+  column-gap: var(--space-5x);
+}
+.gap-x-6 {
+  column-gap: var(--space-6x);
+}
+.gap-x-7 {
+  column-gap: var(--space-7x);
+}
+.gap-x-8 {
+  column-gap: var(--space-8x);
+}
+
+/* Row Gap */
+.gap-y-0\.25 {
+  row-gap: var(--space-1-4);
+}
+.gap-y-0\.5 {
+  row-gap: var(--space-1-2);
+}
+.gap-y-1 {
+  row-gap: var(--space);
+}
+.gap-y-2 {
+  row-gap: var(--space-2x);
+}
+.gap-y-3 {
+  row-gap: var(--space-3x);
+}
+.gap-y-4 {
+  row-gap: var(--space-4x);
+}
+.gap-y-5 {
+  row-gap: var(--space-5x);
+}
+.gap-y-6 {
+  row-gap: var(--space-6x);
+}
+.gap-y-7 {
+  row-gap: var(--space-7x);
+}
+.gap-y-8 {
+  row-gap: var(--space-8x);
+}

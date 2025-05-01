@@ -11,6 +11,7 @@
 
 @import "spacing.css";
 @import "colors.css";
+@import "layout.css";
 
 * {
   font-family: var(--font-mono);

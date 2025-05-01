@@ -1,2 +1,17 @@
-<h1>Sources#index</h1>
-<p>Find me in app/views/sources/index.html.erb</p>
+<%= tag.header do %>
+  <%= tag.h1("Logwire") %>
+  <%= button_to "Logout", session_path, method: :delete %>
+<% end %>
+
+<%= tag.main class: "px-5" do %>
+  <%= tag.h3("Sources") %>
+
+  <%= tag.ul do %>
+    <%= tag.li do %>
+      <%= tag.a("Source 1", href: "/sources/1") %>
+    <% end %>
+    <%= tag.li do %>
+      <%= tag.a("Source 2", href: "/sources/2") %>
+    <% end %>
+  <% end %>
+<% end %>
