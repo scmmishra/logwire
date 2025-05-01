@@ -1,0 +1,491 @@
+/* --- Margin --- */
+
+/* All sides */
+.m-0\.25 {
+  margin: var(--space-1-4);
+} /* Escaped dot for CSS class */
+.m-0\.5 {
+  margin: var(--space-1-2);
+} /* Escaped dot for CSS class */
+.m-1 {
+  margin: var(--space);
+}
+.m-2 {
+  margin: var(--space-2x);
+}
+.m-3 {
+  margin: var(--space-3x);
+}
+.m-4 {
+  margin: var(--space-4x);
+}
+.m-5 {
+  margin: var(--space-5x);
+}
+.m-6 {
+  margin: var(--space-6x);
+}
+.m-7 {
+  margin: var(--space-7x);
+}
+.m-8 {
+  margin: var(--space-8x);
+}
+
+/* Top */
+.mt-0\.25 {
+  margin-top: var(--space-1-4);
+}
+.mt-0\.5 {
+  margin-top: var(--space-1-2);
+}
+.mt-1 {
+  margin-top: var(--space);
+}
+.mt-2 {
+  margin-top: var(--space-2x);
+}
+.mt-3 {
+  margin-top: var(--space-3x);
+}
+.mt-4 {
+  margin-top: var(--space-4x);
+}
+.mt-5 {
+  margin-top: var(--space-5x);
+}
+.mt-6 {
+  margin-top: var(--space-6x);
+}
+.mt-7 {
+  margin-top: var(--space-7x);
+}
+.mt-8 {
+  margin-top: var(--space-8x);
+}
+
+/* Right */
+.mr-0\.25 {
+  margin-right: var(--space-1-4);
+}
+.mr-0\.5 {
+  margin-right: var(--space-1-2);
+}
+.mr-1 {
+  margin-right: var(--space);
+}
+.mr-2 {
+  margin-right: var(--space-2x);
+}
+.mr-3 {
+  margin-right: var(--space-3x);
+}
+.mr-4 {
+  margin-right: var(--space-4x);
+}
+.mr-5 {
+  margin-right: var(--space-5x);
+}
+.mr-6 {
+  margin-right: var(--space-6x);
+}
+.mr-7 {
+  margin-right: var(--space-7x);
+}
+.mr-8 {
+  margin-right: var(--space-8x);
+}
+
+/* Bottom */
+.mb-0\.25 {
+  margin-bottom: var(--space-1-4);
+}
+.mb-0\.5 {
+  margin-bottom: var(--space-1-2);
+}
+.mb-1 {
+  margin-bottom: var(--space);
+}
+.mb-2 {
+  margin-bottom: var(--space-2x);
+}
+.mb-3 {
+  margin-bottom: var(--space-3x);
+}
+.mb-4 {
+  margin-bottom: var(--space-4x);
+}
+.mb-5 {
+  margin-bottom: var(--space-5x);
+}
+.mb-6 {
+  margin-bottom: var(--space-6x);
+}
+.mb-7 {
+  margin-bottom: var(--space-7x);
+}
+.mb-8 {
+  margin-bottom: var(--space-8x);
+}
+
+/* Left */
+.ml-0\.25 {
+  margin-left: var(--space-1-4);
+}
+.ml-0\.5 {
+  margin-left: var(--space-1-2);
+}
+.ml-1 {
+  margin-left: var(--space);
+}
+.ml-2 {
+  margin-left: var(--space-2x);
+}
+.ml-3 {
+  margin-left: var(--space-3x);
+}
+.ml-4 {
+  margin-left: var(--space-4x);
+}
+.ml-5 {
+  margin-left: var(--space-5x);
+}
+.ml-6 {
+  margin-left: var(--space-6x);
+}
+.ml-7 {
+  margin-left: var(--space-7x);
+}
+.ml-8 {
+  margin-left: var(--space-8x);
+}
+
+/* Horizontal (x-axis) */
+.mx-0\.25 {
+  margin-left: var(--space-1-4);
+  margin-right: var(--space-1-4);
+}
+.mx-0\.5 {
+  margin-left: var(--space-1-2);
+  margin-right: var(--space-1-2);
+}
+.mx-1 {
+  margin-left: var(--space);
+  margin-right: var(--space);
+}
+.mx-2 {
+  margin-left: var(--space-2x);
+  margin-right: var(--space-2x);
+}
+.mx-3 {
+  margin-left: var(--space-3x);
+  margin-right: var(--space-3x);
+}
+.mx-4 {
+  margin-left: var(--space-4x);
+  margin-right: var(--space-4x);
+}
+.mx-5 {
+  margin-left: var(--space-5x);
+  margin-right: var(--space-5x);
+}
+.mx-6 {
+  margin-left: var(--space-6x);
+  margin-right: var(--space-6x);
+}
+.mx-7 {
+  margin-left: var(--space-7x);
+  margin-right: var(--space-7x);
+}
+.mx-8 {
+  margin-left: var(--space-8x);
+  margin-right: var(--space-8x);
+}
+
+/* Vertical (y-axis) */
+.my-0\.25 {
+  margin-top: var(--space-1-4);
+  margin-bottom: var(--space-1-4);
+}
+.my-0\.5 {
+  margin-top: var(--space-1-2);
+  margin-bottom: var(--space-1-2);
+}
+.my-1 {
+  margin-top: var(--space);
+  margin-bottom: var(--space);
+}
+.my-2 {
+  margin-top: var(--space-2x);
+  margin-bottom: var(--space-2x);
+}
+.my-3 {
+  margin-top: var(--space-3x);
+  margin-bottom: var(--space-3x);
+}
+.my-4 {
+  margin-top: var(--space-4x);
+  margin-bottom: var(--space-4x);
+}
+.my-5 {
+  margin-top: var(--space-5x);
+  margin-bottom: var(--space-5x);
+}
+.my-6 {
+  margin-top: var(--space-6x);
+  margin-bottom: var(--space-6x);
+}
+.my-7 {
+  margin-top: var(--space-7x);
+  margin-bottom: var(--space-7x);
+}
+.my-8 {
+  margin-top: var(--space-8x);
+  margin-bottom: var(--space-8x);
+}
+
+/* --- Padding --- */
+
+/* All sides */
+.p-0\.25 {
+  padding: var(--space-1-4);
+}
+.p-0\.5 {
+  padding: var(--space-1-2);
+}
+.p-1 {
+  padding: var(--space);
+}
+.p-2 {
+  padding: var(--space-2x);
+}
+.p-3 {
+  padding: var(--space-3x);
+}
+.p-4 {
+  padding: var(--space-4x);
+}
+.p-5 {
+  padding: var(--space-5x);
+}
+.p-6 {
+  padding: var(--space-6x);
+}
+.p-7 {
+  padding: var(--space-7x);
+}
+.p-8 {
+  padding: var(--space-8x);
+}
+
+/* Top */
+.pt-0\.25 {
+  padding-top: var(--space-1-4);
+}
+.pt-0\.5 {
+  padding-top: var(--space-1-2);
+}
+.pt-1 {
+  padding-top: var(--space);
+}
+.pt-2 {
+  padding-top: var(--space-2x);
+}
+.pt-3 {
+  padding-top: var(--space-3x);
+}
+.pt-4 {
+  padding-top: var(--space-4x);
+}
+.pt-5 {
+  padding-top: var(--space-5x);
+}
+.pt-6 {
+  padding-top: var(--space-6x);
+}
+.pt-7 {
+  padding-top: var(--space-7x);
+}
+.pt-8 {
+  padding-top: var(--space-8x);
+}
+
+/* Right */
+.pr-0\.25 {
+  padding-right: var(--space-1-4);
+}
+.pr-0\.5 {
+  padding-right: var(--space-1-2);
+}
+.pr-1 {
+  padding-right: var(--space);
+}
+.pr-2 {
+  padding-right: var(--space-2x);
+}
+.pr-3 {
+  padding-right: var(--space-3x);
+}
+.pr-4 {
+  padding-right: var(--space-4x);
+}
+.pr-5 {
+  padding-right: var(--space-5x);
+}
+.pr-6 {
+  padding-right: var(--space-6x);
+}
+.pr-7 {
+  padding-right: var(--space-7x);
+}
+.pr-8 {
+  padding-right: var(--space-8x);
+}
+
+/* Bottom */
+.pb-0\.25 {
+  padding-bottom: var(--space-1-4);
+}
+.pb-0\.5 {
+  padding-bottom: var(--space-1-2);
+}
+.pb-1 {
+  padding-bottom: var(--space);
+}
+.pb-2 {
+  padding-bottom: var(--space-2x);
+}
+.pb-3 {
+  padding-bottom: var(--space-3x);
+}
+.pb-4 {
+  padding-bottom: var(--space-4x);
+}
+.pb-5 {
+  padding-bottom: var(--space-5x);
+}
+.pb-6 {
+  padding-bottom: var(--space-6x);
+}
+.pb-7 {
+  padding-bottom: var(--space-7x);
+}
+.pb-8 {
+  padding-bottom: var(--space-8x);
+}
+
+/* Left */
+.pl-0\.25 {
+  padding-left: var(--space-1-4);
+}
+.pl-0\.5 {
+  padding-left: var(--space-1-2);
+}
+.pl-1 {
+  padding-left: var(--space);
+}
+.pl-2 {
+  padding-left: var(--space-2x);
+}
+.pl-3 {
+  padding-left: var(--space-3x);
+}
+.pl-4 {
+  padding-left: var(--space-4x);
+}
+.pl-5 {
+  padding-left: var(--space-5x);
+}
+.pl-6 {
+  padding-left: var(--space-6x);
+}
+.pl-7 {
+  padding-left: var(--space-7x);
+}
+.pl-8 {
+  padding-left: var(--space-8x);
+}
+
+/* Horizontal (x-axis) */
+.px-0\.25 {
+  padding-left: var(--space-1-4);
+  padding-right: var(--space-1-4);
+}
+.px-0\.5 {
+  padding-left: var(--space-1-2);
+  padding-right: var(--space-1-2);
+}
+.px-1 {
+  padding-left: var(--space);
+  padding-right: var(--space);
+}
+.px-2 {
+  padding-left: var(--space-2x);
+  padding-right: var(--space-2x);
+}
+.px-3 {
+  padding-left: var(--space-3x);
+  padding-right: var(--space-3x);
+}
+.px-4 {
+  padding-left: var(--space-4x);
+  padding-right: var(--space-4x);
+}
+.px-5 {
+  padding-left: var(--space-5x);
+  padding-right: var(--space-5x);
+}
+.px-6 {
+  padding-left: var(--space-6x);
+  padding-right: var(--space-6x);
+}
+.px-7 {
+  padding-left: var(--space-7x);
+  padding-right: var(--space-7x);
+}
+.px-8 {
+  padding-left: var(--space-8x);
+  padding-right: var(--space-8x);
+}
+
+/* Vertical (y-axis) */
+.py-0\.25 {
+  padding-top: var(--space-1-4);
+  padding-bottom: var(--space-1-4);
+}
+.py-0\.5 {
+  padding-top: var(--space-1-2);
+  padding-bottom: var(--space-1-2);
+}
+.py-1 {
+  padding-top: var(--space);
+  padding-bottom: var(--space);
+}
+.py-2 {
+  padding-top: var(--space-2x);
+  padding-bottom: var(--space-2x);
+}
+.py-3 {
+  padding-top: var(--space-3x);
+  padding-bottom: var(--space-3x);
+}
+.py-4 {
+  padding-top: var(--space-4x);
+  padding-bottom: var(--space-4x);
+}
+.py-5 {
+  padding-top: var(--space-5x);
+  padding-bottom: var(--space-5x);
+}
+.py-6 {
+  padding-top: var(--space-6x);
+  padding-bottom: var(--space-6x);
+}
+.py-7 {
+  padding-top: var(--space-7x);
+  padding-bottom: var(--space-7x);
+}
+.py-8 {
+  padding-top: var(--space-8x);
+  padding-bottom: var(--space-8x);
+}

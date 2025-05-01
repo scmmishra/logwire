@@ -1,0 +1,303 @@
+/* --- Background Colors --- */
+
+/* Grey */
+.bg-grey-00 {
+  background-color: var(--color-grey-00);
+}
+.bg-grey-20 {
+  background-color: var(--color-grey-20);
+}
+.bg-grey-35 {
+  background-color: var(--color-grey-35);
+}
+.bg-grey-50 {
+  background-color: var(--color-grey-50);
+}
+.bg-grey-100 {
+  background-color: var(--color-grey-100);
+}
+.bg-grey-200 {
+  background-color: var(--color-grey-200);
+}
+.bg-grey-300 {
+  background-color: var(--color-grey-300);
+}
+.bg-grey-400 {
+  background-color: var(--color-grey-400);
+}
+.bg-grey-500 {
+  background-color: var(--color-grey-500);
+}
+.bg-grey-600 {
+  background-color: var(--color-grey-600);
+}
+.bg-grey-700 {
+  background-color: var(--color-grey-700);
+}
+.bg-grey-800 {
+  background-color: var(--color-grey-800);
+}
+.bg-grey-900 {
+  background-color: var(--color-grey-900);
+}
+
+/* Info */
+.bg-info-50 {
+  background-color: var(--color-info-50);
+}
+.bg-info-100 {
+  background-color: var(--color-info-100);
+}
+.bg-info-200 {
+  background-color: var(--color-info-200);
+}
+.bg-info-400 {
+  background-color: var(--color-info-400);
+}
+.bg-info-500 {
+  background-color: var(--color-info-500);
+}
+.bg-info-600 {
+  background-color: var(--color-info-600);
+}
+.bg-info-700 {
+  background-color: var(--color-info-700);
+}
+
+/* Success */
+.bg-success-50 {
+  background-color: var(--color-success-50);
+}
+.bg-success-100 {
+  background-color: var(--color-success-100);
+}
+.bg-success-200 {
+  background-color: var(--color-success-200);
+}
+.bg-success-400 {
+  background-color: var(--color-success-400);
+}
+.bg-success-500 {
+  background-color: var(--color-success-500);
+}
+.bg-success-600 {
+  background-color: var(--color-success-600);
+}
+.bg-success-700 {
+  background-color: var(--color-success-700);
+}
+
+/* Warning */
+.bg-warning-50 {
+  background-color: var(--color-warning-50);
+}
+.bg-warning-100 {
+  background-color: var(--color-warning-100);
+}
+.bg-warning-200 {
+  background-color: var(--color-warning-200);
+}
+.bg-warning-400 {
+  background-color: var(--color-warning-400);
+}
+.bg-warning-500 {
+  background-color: var(--color-warning-500);
+}
+.bg-warning-600 {
+  background-color: var(--color-warning-600);
+}
+.bg-warning-700 {
+  background-color: var(--color-warning-700);
+}
+
+/* Danger */
+.bg-danger-50 {
+  background-color: var(--color-danger-50);
+}
+.bg-danger-100 {
+  background-color: var(--color-danger-100);
+}
+.bg-danger-200 {
+  background-color: var(--color-danger-200);
+}
+.bg-danger-400 {
+  background-color: var(--color-danger-400);
+}
+.bg-danger-500 {
+  background-color: var(--color-danger-500);
+}
+.bg-danger-600 {
+  background-color: var(--color-danger-600);
+}
+.bg-danger-700 {
+  background-color: var(--color-danger-700);
+}
+
+/* Other */
+.bg-cyan-500 {
+  background-color: var(--color-cyan-500);
+}
+.bg-orange-500 {
+  background-color: var(--color-orange-500);
+}
+.bg-fuschia-500 {
+  background-color: var(--color-fuschia-500);
+}
+.bg-purple-500 {
+  background-color: var(--color-purple-500);
+}
+.bg-light {
+  background-color: var(--color-light);
+}
+
+/* --- Text Colors --- */
+
+/* Grey */
+.text-grey-00 {
+  color: var(--color-grey-00);
+}
+.text-grey-20 {
+  color: var(--color-grey-20);
+}
+.text-grey-35 {
+  color: var(--color-grey-35);
+}
+.text-grey-50 {
+  color: var(--color-grey-50);
+}
+.text-grey-100 {
+  color: var(--color-grey-100);
+}
+.text-grey-200 {
+  color: var(--color-grey-200);
+}
+.text-grey-300 {
+  color: var(--color-grey-300);
+}
+.text-grey-400 {
+  color: var(--color-grey-400);
+}
+.text-grey-500 {
+  color: var(--color-grey-500);
+}
+.text-grey-600 {
+  color: var(--color-grey-600);
+}
+.text-grey-700 {
+  color: var(--color-grey-700);
+}
+.text-grey-800 {
+  color: var(--color-grey-800);
+}
+.text-grey-900 {
+  color: var(--color-grey-900);
+}
+
+/* Info */
+.text-info-50 {
+  color: var(--color-info-50);
+}
+.text-info-100 {
+  color: var(--color-info-100);
+}
+.text-info-200 {
+  color: var(--color-info-200);
+}
+.text-info-400 {
+  color: var(--color-info-400);
+}
+.text-info-500 {
+  color: var(--color-info-500);
+}
+.text-info-600 {
+  color: var(--color-info-600);
+}
+.text-info-700 {
+  color: var(--color-info-700);
+}
+
+/* Success */
+.text-success-50 {
+  color: var(--color-success-50);
+}
+.text-success-100 {
+  color: var(--color-success-100);
+}
+.text-success-200 {
+  color: var(--color-success-200);
+}
+.text-success-400 {
+  color: var(--color-success-400);
+}
+.text-success-500 {
+  color: var(--color-success-500);
+}
+.text-success-600 {
+  color: var(--color-success-600);
+}
+.text-success-700 {
+  color: var(--color-success-700);
+}
+
+/* Warning */
+.text-warning-50 {
+  color: var(--color-warning-50);
+}
+.text-warning-100 {
+  color: var(--color-warning-100);
+}
+.text-warning-200 {
+  color: var(--color-warning-200);
+}
+.text-warning-400 {
+  color: var(--color-warning-400);
+}
+.text-warning-500 {
+  color: var(--color-warning-500);
+}
+.text-warning-600 {
+  color: var(--color-warning-600);
+}
+.text-warning-700 {
+  color: var(--color-warning-700);
+}
+
+/* Danger */
+.text-danger-50 {
+  color: var(--color-danger-50);
+}
+.text-danger-100 {
+  color: var(--color-danger-100);
+}
+.text-danger-200 {
+  color: var(--color-danger-200);
+}
+.text-danger-400 {
+  color: var(--color-danger-400);
+}
+.text-danger-500 {
+  color: var(--color-danger-500);
+}
+.text-danger-600 {
+  color: var(--color-danger-600);
+}
+.text-danger-700 {
+  color: var(--color-danger-700);
+}
+
+/* Other */
+.text-cyan-500 {
+  color: var(--color-cyan-500);
+}
+.text-orange-500 {
+  color: var(--color-orange-500);
+}
+.text-fuschia-500 {
+  color: var(--color-fuschia-500);
+}
+.text-purple-500 {
+  color: var(--color-purple-500);
+}
+.text-light {
+  color: var(--color-light);
+}

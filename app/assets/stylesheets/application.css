@@ -8,3 +8,33 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+@import "spacing.css";
+@import "colors.css";
+
+* {
+  font-family: var(--font-mono);
+}
+
+main.form {
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+a.lost {
+  display: inline-block;
+  font-size: var(--font-size-40);
+  letter-spacing: 0px;
+  text-transform: none;
+  float: right;
+  margin: 0px;
+}
+
+main {
+  & a:any-link {
+    text-underline-offset: 1px;
+    font-weight: 700;
+    color: var(--color-grey-700);
+    text-decoration: underline;
+  }
+}
